@@ -1,0 +1,388 @@
+/* =====================================================
+   THE GOAT PROJECT
+   hero.css
+   ===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Montserrat',sans-serif;
+
+    background:#04070d;
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/* =====================================================
+   BACKGROUND
+   ===================================================== */
+
+.background-gradient{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-20;
+
+    background:
+    linear-gradient(
+        -45deg,
+        #031525,
+        #0c5132,
+        #1e3a8a,
+        #b8860b
+    );
+
+    background-size:400% 400%;
+
+    animation:gradientMove 18s ease infinite;
+
+}
+
+@keyframes gradientMove{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+/* =====================================================
+   HERO
+   ===================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    padding:60px 20px;
+
+}
+
+/* Portugal flag */
+
+.flag-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(0,120,40,.15) 40%,
+        rgba(180,0,0,.15) 40%
+    );
+
+    z-index:-1;
+
+}
+
+/* =====================================================
+   IMAGE
+   ===================================================== */
+
+.hero-image{
+
+    width:420px;
+
+    height:420px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:8px solid gold;
+
+    box-shadow:
+        0 0 20px gold,
+        0 0 60px rgba(255,215,0,.45),
+        0 0 120px rgba(255,215,0,.2);
+
+    animation:
+        heroFloat 5s ease-in-out infinite;
+
+    transition:.4s;
+
+}
+
+.hero-image:hover{
+
+    transform:scale(1.04);
+
+}
+
+@keyframes heroFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =====================================================
+   TITLE
+   ===================================================== */
+
+.hero-title{
+
+    margin-top:40px;
+
+    font-size:6rem;
+
+    font-weight:900;
+
+    line-height:.92;
+
+    text-transform:uppercase;
+
+    text-shadow:
+
+        0 0 12px gold,
+
+        0 0 30px gold,
+
+        0 0 60px rgba(255,215,0,.4);
+
+}
+
+.hero-title span{
+
+    display:block;
+
+}
+
+.hero-subtitle{
+
+    margin-top:25px;
+
+    color:gold;
+
+    font-size:1.6rem;
+
+    letter-spacing:6px;
+
+    font-weight:600;
+
+}
+
+.hero-siuuu{
+
+    margin-top:25px;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+}
+
+/* =====================================================
+   BUTTON
+   ===================================================== */
+
+#siuuuButton{
+
+    margin-top:40px;
+
+    padding:18px 50px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #ffd700,
+        #ffb700
+    );
+
+    color:#111;
+
+    font-size:1.2rem;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+
+        0 0 25px gold;
+
+}
+
+#siuuuButton:hover{
+
+    transform:
+
+        scale(1.08);
+
+    box-shadow:
+
+        0 0 40px gold,
+
+        0 0 70px rgba(255,215,0,.5);
+
+}
+
+/* =====================================================
+   GOAT BADGE
+   ===================================================== */
+
+.goat-badge{
+
+    position:absolute;
+
+    top:35px;
+
+    right:35px;
+
+    padding:14px 22px;
+
+    border-radius:40px;
+
+    border:2px solid gold;
+
+    color:gold;
+
+    background:rgba(255,215,0,.12);
+
+    backdrop-filter:blur(12px);
+
+    font-weight:700;
+
+    animation:pulseBadge 2.5s infinite;
+
+}
+
+@keyframes pulseBadge{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+/* =====================================================
+   STADIUM LIGHTS
+   ===================================================== */
+
+.stadium-lights{
+
+    position:absolute;
+
+    top:0;
+
+    width:100%;
+
+    height:300px;
+
+    pointer-events:none;
+
+}
+
+.light{
+
+    position:absolute;
+
+    width:320px;
+
+    height:320px;
+
+    border-radius:50%;
+
+    background:
+
+        radial-gradient(
+
+            rgba(255,255,255,.35),
+
+            transparent 70%
+
+        );
+
+    filter:blur(40px);
+
+}
+
+.left-light{
+
+    left:-80px;
+
+}
+
+.center-light{
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+.right-light{
+
+    right:-80px;
+
+}

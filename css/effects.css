@@ -1,0 +1,547 @@
+/* =====================================================
+   THE GOAT PROJECT
+   effects.css
+   ===================================================== */
+
+
+/* ===========================
+   PARTICLE LAYER
+=========================== */
+
+#particles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-8;
+
+}
+
+.particle{
+
+    position:absolute;
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:white;
+
+    opacity:.35;
+
+    animation:particleFloat linear infinite;
+
+}
+
+@keyframes particleFloat{
+
+    from{
+
+        transform:
+        translateY(100vh)
+        scale(0);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:.5;
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        scale(1);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ===========================
+   FLOATING FOOTBALLS
+=========================== */
+
+.football{
+
+    position:fixed;
+
+    font-size:2.2rem;
+
+    opacity:.18;
+
+    pointer-events:none;
+
+    z-index:-4;
+
+}
+
+.football1{
+
+    left:5%;
+
+    animation:
+    footballOne 18s linear infinite;
+
+}
+
+.football2{
+
+    left:22%;
+
+    animation:
+    footballTwo 22s linear infinite;
+
+}
+
+.football3{
+
+    left:48%;
+
+    animation:
+    footballThree 16s linear infinite;
+
+}
+
+.football4{
+
+    left:72%;
+
+    animation:
+    footballFour 24s linear infinite;
+
+}
+
+.football5{
+
+    left:90%;
+
+    animation:
+    footballFive 20s linear infinite;
+
+}
+
+@keyframes footballOne{
+
+    from{
+
+        transform:
+        translateY(110vh)
+        rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        rotate(720deg);
+
+    }
+
+}
+
+@keyframes footballTwo{
+
+    from{
+
+        transform:
+        translateY(120vh)
+        rotate(180deg);
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        rotate(900deg);
+
+    }
+
+}
+
+@keyframes footballThree{
+
+    from{
+
+        transform:
+        translateY(120vh)
+        rotate(90deg);
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        rotate(720deg);
+
+    }
+
+}
+
+@keyframes footballFour{
+
+    from{
+
+        transform:
+        translateY(120vh)
+        rotate(360deg);
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        rotate(1080deg);
+
+    }
+
+}
+
+@keyframes footballFive{
+
+    from{
+
+        transform:
+        translateY(120vh)
+        rotate(45deg);
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        rotate(720deg);
+
+    }
+
+}
+
+
+/* ===========================
+   GLASS SHINE
+=========================== */
+
+.club::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-100%;
+
+    left:-40%;
+
+    width:50%;
+
+    height:300%;
+
+    background:
+
+    linear-gradient(
+
+        transparent,
+
+        rgba(255,255,255,.18),
+
+        transparent
+
+    );
+
+    transform:rotate(25deg);
+
+    transition:.8s;
+
+}
+
+.club:hover::before{
+
+    left:140%;
+
+}
+
+
+/* ===========================
+   HERO GLOW
+=========================== */
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:900px;
+
+    height:900px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+        rgba(255,215,0,.08),
+
+        transparent 70%
+
+    );
+
+    z-index:-2;
+
+    animation:
+
+    heroGlow 6s ease infinite;
+
+}
+
+@keyframes heroGlow{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+}
+
+
+/* ===========================
+   GOLD SPARKLES
+=========================== */
+
+.sparkle{
+
+    position:fixed;
+
+    width:5px;
+
+    height:5px;
+
+    border-radius:50%;
+
+    background:gold;
+
+    pointer-events:none;
+
+    animation:sparkleFade .8s linear forwards;
+
+}
+
+@keyframes sparkleFade{
+
+    from{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:scale(0);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ===========================
+   BUTTON EFFECT
+=========================== */
+
+#siuuuButton{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+#siuuuButton::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-120%;
+
+    top:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.55),
+
+        transparent
+
+    );
+
+    transition:.6s;
+
+}
+
+#siuuuButton:hover::before{
+
+    left:130%;
+
+}
+
+
+/* ===========================
+   GOAT BADGE
+=========================== */
+
+.goat-badge{
+
+    box-shadow:
+
+        0 0 25px gold,
+
+        inset 0 0 20px rgba(255,215,0,.2);
+
+}
+
+
+/* ===========================
+   IMAGE SHADOW
+=========================== */
+
+.hero-image{
+
+    filter:
+
+    drop-shadow(0 0 35px gold);
+
+}
+
+
+/* ===========================
+   SECTION TITLES
+=========================== */
+
+.section-title{
+
+    position:relative;
+
+}
+
+.section-title::after{
+
+    content:"";
+
+    display:block;
+
+    width:140px;
+
+    height:4px;
+
+    margin:18px auto;
+
+    border-radius:10px;
+
+    background:
+
+    linear-gradient(
+
+        to right,
+
+        transparent,
+
+        gold,
+
+        transparent
+
+    );
+
+}
+
+
+/* ===========================
+   FOOTER GLOW
+=========================== */
+
+footer{
+
+    box-shadow:
+
+        inset 0 25px 60px rgba(255,215,0,.05);
+
+}
+
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:gold;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ffe76a;
+
+}
+/* ==================================
+   PARTICLE GLOW
+================================== */
+
+.particle{
+
+    box-shadow:
+        0 0 8px currentColor,
+        0 0 18px currentColor;
+
+}

@@ -1,0 +1,492 @@
+/* =====================================================
+   THE GOAT PROJECT
+   animations.css
+   ===================================================== */
+
+/* ===========================
+   HERO ENTRANCE
+=========================== */
+
+.hero-content{
+
+    animation:heroEntrance 1.8s ease;
+
+}
+
+@keyframes heroEntrance{
+
+    0%{
+
+        opacity:0;
+
+        transform:
+        translateY(80px)
+        scale(.95);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+
+    }
+
+}
+
+/* ===========================
+   TITLE GLOW
+=========================== */
+
+.hero-title{
+
+    animation:titleGlow 4s ease-in-out infinite;
+
+}
+
+@keyframes titleGlow{
+
+    0%,100%{
+
+        text-shadow:
+
+        0 0 10px gold,
+
+        0 0 25px gold,
+
+        0 0 60px rgba(255,215,0,.4);
+
+    }
+
+    50%{
+
+        text-shadow:
+
+        0 0 18px gold,
+
+        0 0 45px gold,
+
+        0 0 90px rgba(255,215,0,.75);
+
+    }
+
+}
+
+/* ===========================
+   SUBTITLE
+=========================== */
+
+.hero-subtitle{
+
+    animation:subtitlePulse 3s ease-in-out infinite;
+
+}
+
+@keyframes subtitlePulse{
+
+    0%,100%{
+
+        letter-spacing:6px;
+
+    }
+
+    50%{
+
+        letter-spacing:10px;
+
+    }
+
+}
+
+/* ===========================
+   SIUU TEXT
+=========================== */
+
+.hero-siuuu{
+
+    animation:siuuuGlow 2.5s infinite;
+
+}
+
+@keyframes siuuuGlow{
+
+    0%,100%{
+
+        color:white;
+
+    }
+
+    50%{
+
+        color:#FFD700;
+
+    }
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+#siuuuButton{
+
+    animation:buttonFloat 3s ease-in-out infinite;
+
+}
+
+@keyframes buttonFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+/* ===========================
+   GOAT BADGE
+=========================== */
+
+.goat-badge{
+
+    animation:
+
+        badgePulse 2.5s infinite,
+
+        badgeRotate 12s linear infinite;
+
+}
+
+@keyframes badgePulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+@keyframes badgeRotate{
+
+    from{
+
+        filter:hue-rotate(0deg);
+
+    }
+
+    to{
+
+        filter:hue-rotate(360deg);
+
+    }
+
+}
+
+/* ===========================
+   TIMELINE CARDS
+=========================== */
+
+.club{
+
+    animation:
+
+        cardFloat 5s ease-in-out infinite;
+
+}
+
+.club:nth-child(even){
+
+    animation-delay:.6s;
+
+}
+
+.club:nth-child(odd){
+
+    animation-delay:.2s;
+
+}
+
+@keyframes cardFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-6px);
+
+    }
+
+}
+
+/* ===========================
+   TIMELINE LINE
+=========================== */
+
+.timeline::before{
+
+    animation:lineGlow 4s infinite;
+
+}
+
+@keyframes lineGlow{
+
+    0%,100%{
+
+        box-shadow:
+
+        0 0 15px gold;
+
+    }
+
+    50%{
+
+        box-shadow:
+
+        0 0 40px gold;
+
+    }
+
+}
+
+/* ===========================
+   QUOTE
+=========================== */
+
+.quote h2{
+
+    animation:quoteFade 8s infinite;
+
+}
+
+.quote h2:nth-child(2){
+
+    animation-delay:2s;
+
+}
+
+.quote h2:nth-child(3){
+
+    animation-delay:4s;
+
+}
+
+@keyframes quoteFade{
+
+    0%,100%{
+
+        opacity:.5;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer-goat{
+
+    animation:footerGlow 3s infinite;
+
+}
+
+@keyframes footerGlow{
+
+    0%,100%{
+
+        text-shadow:
+
+        0 0 12px gold;
+
+    }
+
+    50%{
+
+        text-shadow:
+
+        0 0 35px gold;
+
+    }
+
+}
+
+/* ===========================
+   STADIUM LIGHTS
+=========================== */
+
+.light{
+
+    animation:lightSweep 6s ease-in-out infinite;
+
+}
+
+.left-light{
+
+    animation-delay:0s;
+
+}
+
+.center-light{
+
+    animation-delay:2s;
+
+}
+
+.right-light{
+
+    animation-delay:4s;
+
+}
+
+@keyframes lightSweep{
+
+    0%,100%{
+
+        opacity:.2;
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        opacity:.65;
+
+        transform:scale(1.25);
+
+    }
+
+}
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.background-gradient{
+
+    animation:
+
+        gradientMove 18s ease infinite,
+
+        backgroundZoom 20s ease-in-out infinite;
+
+}
+
+@keyframes backgroundZoom{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.hero-image{
+
+    animation:
+
+        heroFloat 5s ease-in-out infinite,
+
+        heroGlowPulse 4s ease-in-out infinite;
+
+}
+
+@keyframes heroGlowPulse{
+
+    0%,100%{
+
+        filter:
+
+        drop-shadow(0 0 20px gold);
+
+    }
+
+    50%{
+
+        filter:
+
+        drop-shadow(0 0 60px gold);
+
+    }
+
+}
+
+/* ===========================
+   FADE-IN
+=========================== */
+
+.fade-up{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:
+
+    opacity .9s ease,
+
+    transform .9s ease;
+
+}
+
+.fade-up.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ===========================
+   HOVER SCALE
+=========================== */
+
+.club,
+.hero-image,
+#siuuuButton{
+
+    transition:
+
+    transform .35s ease,
+
+    box-shadow .35s ease;
+
+}
